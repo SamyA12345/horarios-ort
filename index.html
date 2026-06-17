@@ -149,6 +149,38 @@
     padding: 0 8px;
   }
 
+  a.whatsapp-btn {
+    appearance: none;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+    width: 100%;
+    padding: 16px 20px;
+    border-radius: 16px;
+    background: #25D366;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 0.01em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    box-shadow: 0 10px 24px -8px rgba(37,211,102,0.5);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  a.whatsapp-btn:active {
+    transform: scale(0.97);
+    box-shadow: 0 6px 14px -6px rgba(37,211,102,0.45);
+  }
+
+  a.whatsapp-btn svg {
+    width: 21px;
+    height: 21px;
+    flex-shrink: 0;
+  }
+
   .toast {
     position: fixed;
     bottom: 24px;
@@ -209,6 +241,14 @@
       Guardar en mi galeria
     </button>
     <p class="hint" id="hintText">Si no se abre el menu para guardar, mantén presionada la imagen de arriba y elige "Guardar imagen".</p>
+
+    <a class="whatsapp-btn" href="https://wa.me/525552905656?text=Hola" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-1.746-.873-2.89-1.557-4.04-3.53-.305-.524.305-.487.873-1.62.097-.198.05-.371-.05-.52-.099-.149-.67-1.612-.916-2.207-.247-.595-.495-.514-.67-.514-.173 0-.42-.025-.644-.025-.223 0-.594.075-.91.397-.297.32-1.16 1.135-1.16 2.768 0 1.635 1.16 3.21 1.32 3.434.16.224 2.207 3.37 5.346 4.59 2.65 1.024 3.198.82 3.78.769.58-.05 1.87-.766 2.135-1.51.265-.744.265-1.388.184-1.51-.08-.123-.297-.198-.594-.347z"/>
+        <path d="M12.05 2C6.582 2 2.13 6.45 2.13 11.92c0 1.876.508 3.633 1.39 5.146L2 22l5.05-1.485c1.45.795 3.11 1.246 4.9 1.246h.005c5.467 0 9.92-4.452 9.92-9.92 0-2.65-1.034-5.142-2.91-7.018A9.86 9.86 0 0 0 12.055 2zm0 1.7a8.17 8.17 0 0 1 5.81 2.41 8.16 8.16 0 0 1 2.41 5.81c0 4.535-3.69 8.22-8.225 8.22h-.005a8.2 8.2 0 0 1-4.18-1.144l-.3-.18-3.105.914.93-3.025-.196-.31a8.16 8.16 0 0 1-1.25-4.346C3.95 7.39 7.64 3.7 12.05 3.7z"/>
+      </svg>
+      Escríbenos por WhatsApp
+    </a>
   </div>
 
   <footer>ortoflex.mx &nbsp;·&nbsp; WhatsApp 55 52 90 56 56</footer>
